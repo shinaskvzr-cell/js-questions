@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        // console.log("1st Question");
+        // function operations(arr) {
+        //     let x = 0;
+        //     for (let i = 0; i < arr.length; i++) {
+        //         if (arr[i].includes("++")) {
+        //             x++;
+        //         } else {
+        //             x--;
+        //         }
+        //     }
+        //     return x;
+        // }
+        // console.log(operations(["--X", "X++", "X++"])); 
+        // console.log(operations(["++X", "++X", "X++"])); 
+        // console.log(operations(["X++", "++X", "--X", "X--"]));
+
+
+        // console.log("2nd Question");
+        // function runningTotal(arr) {
+        //     let sum = 0;
+        //     let result = [];
+        //     for (let i = 0; i < arr.length; i++) {
+        //         sum += arr[i];
+        //         result.push(sum);
+        //     }
+        //     return result;
+        // }
+        // console.log(runningTotal([1, 2, 3, 4])); 
+        // console.log(runningTotal([5, -2, 10])); 
+        // console.log(runningTotal([]));
+
+
+        // console.log("3rd Question");
+        // function compressString(str){
+        //     let result="";
+        //     count=1;
+        //     for(let i=0;i<str.length;i++){
+        //         if(str[i]==str[i+1]){
+        //             count++
+        //         }else{
+        //             result += str[i]+(count > 1 ? count : "");
+        //             count=1;
+        //         }
+        //     }
+        //     return ((result.length>str.length)?str:result);
+        // }
+        // console.log(compressString("aaabbccc"));
+        // console.log(compressString("abcd"));
+        // console.log(compressString("aaabbcc"));
+        // console.log(compressString("sshi"));
+        // console.log(compressString("muhammed"));
+
+
+        // console.log("4th Question");
+        // function constFrequency(arr){
+        //     let obj={};
+        //     for(let i=0;i<arr.length;i++){
+        //         let word=arr[i];
+        //         if(obj[word]){
+        //             obj[word]++;
+        //         }else{
+        //             obj[word]=1
+        //         }
+        //     }
+        //     return obj;
+        // }
+        // console.log(constFrequency(["apple","banana","apple","ornage","banana","apple"]));
+
+
+        // console.log("5th Question");
+        // function toggleCounter(arr){
+        //     counter=0;
+        //     for(let i=0;i<arr.length;i++){
+        //         if(arr[i]=="ON"){
+        //             counter++;
+        //         }else{
+        //             counter--
+        //         }
+        //     }
+        //     return counter;
+        // }
+        // console.log(toggleCounter(["ON", "OFF", "ON", "ON"]));
+        // console.log(toggleCounter(["OFF", "OFF", "ON"]));
+        // console.log( toggleCounter([]));
+
+
+        // console.log("6th Question");
+        // function flipBinary(arr){
+        //     let newArr=[];
+        //     for(let i=0;i<arr.length;i++){
+        //         if(arr[i]==0){
+        //             newArr.push(1);
+        //         }else{
+        //             newArr.push(0);
+        //         }
+        //     }
+        //     return newArr;
+        // }
+        // console.log(flipBinary([1, 0, 0, 1, 1]));
+        // console.log(flipBinary([0, 0, 0, 0]));
+        // console.log(flipBinary([1, 1, 0, 1, 0, 0]));
+
+
+        // console.log("7th Question");
+        // function isPositiveDominant(arr){
+        //     let positive=new Set();
+        //     let negative=new Set();
+        //     for (let i=0;i<arr.length;i++){
+        //         if(arr[i]>0){
+        //             positive.add(arr[i]);
+        //         }
+        //         else if(arr[i]<0){
+        //             negative.add(arr[i]);
+        //         }
+        //     }
+        //     return positive.size>negative.size;
+        // }
+        // console.log(isPositiveDominant([1, 1, 1, 1, -3, -4]));
+        // console.log(isPositiveDominant([5, 99, 832, -3, -4]));
+        // console.log(isPositiveDominant([5, 99, 832, -3, -4]));
+
+
+        // console.log("8th Question");
+        // function countCharacters(str){
+        //     let object={};
+        //     for(let i=0;i<str.length;i++){
+        //         let word=str[i];
+        //         if(word==" ") continue;
+        //         if(object[word]){
+        //             object[word]++
+        //         }else{
+        //             object[word]=1
+        //         }
+        //     }
+        //     return object;
+        // }
+        // console.log(countCharacters("I love javascript"));
+
+
+        // console.log("9th Question")
+        // function findIndex(arr,target){
+        //     let index=[];
+        //     let sum=0;
+        //     for (let i=0;i<arr.length;i++){
+        //         if(sum+arr[i]<=target){
+        //             sum+=arr[i];
+        //             index.push(i);
+        //         }
+        //         if(sum===target){
+        //             return index;
+        //         }
+        //     }
+        //     return [];
+        // }
+        // console.log(findIndex([2, 1, 11, 15], 9));
+
+
+        // console.log("10th Question");
+        // function missingNumber(arr) {
+        //     for (let i = 0; i < arr.length; i++) {
+        //         if (arr[i + 1] - arr[i] != 1) {
+        //             return arr[i] + 1;
+        //         }
+        //     }
+        //     return null;
+        // }
+        // console.log(missingNumber([1, 2, 4, 5])); 
+        // console.log(missingNumber([10, 12, 13, 14]));
+
+
+        // console.log("11th Question");
+        // function oddOrEven(num){
+        //     sum=0;
+        //     let strNum=num.toString();
+        //     for (let i=0;i<strNum.length;i++){
+        //         sum+=parseInt(strNum[i]);
+        //     }
+        //     if(sum%2==0){
+        //         return "Even";
+        //     }else{
+        //     return "Odd";
+        //     }
+        // }
+        // console.log(oddOrEven(43));
+        // console.log(oddOrEven(4898));
+        // console.log(oddOrEven(121));
+
+
+        // console.log("12th Question");
+        // function sumOfObjectValues(obj) {
+        //     let sum = 0;
+        //     for (let key in obj) {
+        //         sum += obj[key];
+        //     }
+        //     return sum;
+        // }
+        // console.log(sumOfObjectValues({ first: 1, second: 6, third: 5 }));   
+        // console.log(sumOfObjectValues({ first: 1, second: -6, third: 10 })); 
+        // console.log(sumOfObjectValues({ first: 3, second: 2.6, third: 10 })); 
+
+
+        // console.log("13th Question");
+        // function mostFrequent(arr) {
+        //     let freq = {};   // object to store frequency
+
+        //     // count frequencies
+        //     for (let i = 0; i < arr.length; i++) {
+        //         let element = arr[i];
+        //         if (freq[element]) {
+        //             freq[element]++;
+        //         } else {
+        //             freq[element] = 1;
+        //         }
+        //     }r
+
+        //     let maxCount = 0;
+        //     let most = "";
+
+        //     // ✅ loop over freq (not obj)
+        //     for (let key in freq) {
+        //         if (freq[key] > maxCount) {
+        //             maxCount = freq[key];
+        //             most = key;
+        //         }
+        //     }
+
+        //     return most;
+        // }
+
+        // console.log(mostFrequent([1, 3, 2, 3, 4, 3, 5, 2, 3]));
+        // ➞ 3
+
+
+        // console.log("14th Question");
+        // function diffSum(num1, num2) {
+        //     let notDiv = [];
+        //     let div = []
+        //     sumDiv = 0;
+        //     sumNotDiv = 0;
+        //     for (let i = 1; i <= num1; i++) {
+        //         if (i % num2 == 0) {
+        //             div.push(i);
+        //         } else {
+        //             notDiv.push(i);
+        //         }
+        //     }
+        //     for (let i = 0; i < div.length; i++) {
+        //         sumDiv += div[i];
+        //     }
+        //     for (let i = 0; i < notDiv.length; i++) {
+        //         sumNotDiv += notDiv[i];
+        //     }
+        //     return sumNotDiv - sumDiv;
+        // }
+        // console.log(diffSum(10, 3));
+        // console.log(diffSum(12,4));
+
+
+        // console.log("15th Question");
+        // function checkLastDigit(num) {
+        //     let count = 0;
+        //     let last = num[num.length - 1];
+        //     for (let i = 0; i < num.length; i++) {
+        //         if (last == num[i]) {
+        //             count++;
+        //         }
+        //     }
+        //     if (count > 1) {
+        //         return "Match";
+        //     } else {
+        //         return "Unique";
+        //     }
+        // }
+        // console.log(checkLastDigit("727"));  
+        // console.log(checkLastDigit("1234")); 
+        // console.log(checkLastDigit("182"));  
+
+
+        // console.log("16th Question");
+        // function objectToString(obj){
+        //     return Object.values(obj).join(" ");
+        // }
+        // console.log(objectToString({ 1: "Code", 2: "Your", 3: "Future" })); 
+
+
+        // console.log("17th Question");
+        // function getAverage(obj) {
+        //     let sum = 0;
+        //     let marks = obj.marks;
+        //     for (let i = 0; i < marks.length; i++) {
+        //         sum += marks[i];
+        //     }
+        //     return sum / marks.length
+        // }
+        // console.log(getAverage({ name: "John", marks: [25, 45, 10, 30] })); 
+        // console.log(getAverage({ name: "Kevin", marks: [50, 45, 40, 40, 25] }));
+
+
+        // console.log("18th Question");
+        // function oddEven(num) {
+        //     let sum = 0;
+        //     for (let i = 0; i < num.length; i++) {
+        //         sum += num[i];
+        //     }
+        //     return (sum % 2 == 0 ? "Even" : "Odd");
+        // }
+        // console.log(oddEven([0, 1, 4]));
+        // console.log(oddEven([0, -1, -5]));
+        // console.log(oddEven([0]));
+
+
+
+        // console.log("19th Question");
+        // function longest(str){
+        //     longest=" "
+        //     let word=str.split(" ");
+        //     for(let i=0;i<word.length;i++){
+        //         if (word[i].length>longest.length){
+        //             longest=word[i];
+        //         }
+        //     }
+        //     return longest;
+        // }
+        // console.log(longest("Web Development Tutorial"));
+
+
+
+        // console.log("20th Question");
+        // function arrayOfMultiples(num1,num2){
+        //     newArr=[];
+        //     for(let i=1;i<=num2;i++){
+        //         let multiple=num1*i;
+        //         newArr.push(multiple);
+        //     }
+        //     return newArr;
+        // }
+        // console.log(arrayOfMultiples(7, 5));
+        // console.log(arrayOfMultiples(12, 10));
+
+
+        // console.log("21th Question");
+        // function uniqueCharacters(str){
+        //     let lower=str.toLowerCase();
+        //     let newStr = new Set(str);
+        //     return newStr.size===str.size;
+        // }
+        // console.log(uniqueCharacters("abcdeA"));
+
+
+        // console.log("22nd Question");
+        // function countVowel(str){
+        //     let vowels="aeiou";
+        //     let count=0;
+        //     // str=str.toLowerCase();
+        //     for (let i=0;i<str.length;i++){
+        //         if(vowels.includes(str[i])){
+        //             count++;
+        //         }
+        //     }
+        //     return count;
+        // }
+        // console.log(countVowel("bridgeON"));
+        // console.log(countVowel("shinas Muhammed K"));
+
+
+        // console.log("23rd Question");
+        // function sumOfObj(obj){
+        //     let sum=0;
+        //     for (let key in obj){
+        //         sum+=obj[key];
+        //     }
+        //     return sum;
+        // }
+        // console.log(sumOfObj({ first: 1, second: 6, third: 5 } ));
+        // console.log(sumOfObj({ first: 890, second: 098765, third: 12345 } ));
+
+
+
+        // console.log("24th Question");
+        // toArray = n => n.toString().split("");
+        // console.log(toArray(235));
+
+
+
+        // console.log("25th Question");
+        // function oddEven(arr){
+        //     let sum=0;
+        //     for(let i=0;i<arr.length;i++){
+        //         sum+=arr[i];
+        //     }
+        //     return sum > 0 ? "Positive" :(sum < 0 ? "Negative" : "Zero")
+        // }
+        // console.log(oddEven([0, 1, 4]) );
+        // console.log(oddEven([0, -1, -5]) );
+        // console.log(oddEven([0]));
+
+
+
+        // console.log("26th Question");
+        // function getSalary(obj) {
+        //     let sum = 0;
+        //     for (let i = 0; i < obj.length; i++) {
+        //         sum += obj[i].salary;
+        //     }
+        //     return sum;
+        // }
+        // console.log(getSalary([
+        //     { name: "Bella", salary: 29000 },
+        //     { name: "Smith", salary: 32000 }
+        // ]));
+
+
+        // console.log("27th Question");
+        // const words = ["apple", "banana", "cherry", "blueberry"];
+        // let longest = "";
+        // for (let i = 0; i < words.length; i++) {
+        //     if (words[i].length > longest.length) {
+        //         longest = words[i];
+        //     }            
+        // }
+        // console.log(longest);
+
+
+
+        // console.log("28th Question")
+
+
+
+        // console.log("29th Question");
+        // function uniqueCharacters(arr){
+        //     let newArr= new Set();
+        //     for(let i=0;i<arr.length;i++){
+        //         newArr.add(arr[i]);
+        //     }
+        //     return arr.length<newArr.length;
+        // }
+        // console.log(uniqueCharacters(["a","b","c","d"]));
+
+
+
+        
+    </script>
+</body>
+
+</html>
